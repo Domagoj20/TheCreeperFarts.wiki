@@ -1,0 +1,1 @@
+Welcom to Nerdy Craft factions server
